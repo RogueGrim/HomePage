@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.aboutMe{
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    max-width: 60vw;
+    justify-self: center;
+    margin-top: 5%;
+}
+
+.aboutDiv{
+    max-width: fit-content;
+    align-self: center;
+    padding: 5%;
+    box-shadow: 2px 2px 10px;
+}
+
+.linkDiv{
+    display: flex;
+    justify-content: end;
+    gap:10px;
+}
+.linkDiv > a{
+    width: 5%;
+}
+
+.imageDiv{
+    position: relative;
+    box-shadow: 0px 2px 10px;
+}
+.imageDiv > h1{
+    width: fit-content;
+    position: absolute;
+    bottom: 5%;
+    color: white;
+    font-size: 250%;
+}
+.imageDiv > img{
+    width: 15vw;
+    object-fit: fill;
+}
+
+.myProjects{
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+    max-width: 80vw;
+    justify-self: center;
+}
+.myProjects > h1 {
+    grid-column: 1 / 4;
+}
+
+.title{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1%;
+    margin-bottom: 5%;
+}
+.title>h1{
+    max-width: fit-content;
+}
+.description{
+    width: 100%;
+    margin-top: auto;
+}
+.card{
+    width: 80%;
+    height: auto;
+    padding: 1rem;
+    box-shadow: 5px 5px 10px;
+    display: flex;
+    flex-direction: column;
+}
+.card > img{
+    width: 100%;
+    height: auto;
+}
+
+.linkDivCard{
+    display: flex;
+    gap:5%
+
+}
+
+.linkDivCard >a{
+    min-width: 25px;
+    max-width: 10%;
+}
+
+.contactMe{
+    margin-top: 50px;
+    display: flex;
+    gap: 10%;
+    padding: 2%;
+    background-color: lightblue;
+    justify-content: center;
+}
+
+.contactDetails{
+    display: flex;
+    flex-direction: column;
+    gap: 5%;
+    
+}
+.number img{
+    max-width: 5%;
+}
+
+.email img{
+    max-width: 5%;
+}
+.contactMe > img{
+    max-width: 40%;
+}
+.linkDivContact >a img{
+    max-width: 10%;
+}
