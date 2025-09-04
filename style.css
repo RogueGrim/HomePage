@@ -1,28 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 *{
     margin: 0;
     padding: 0;
 }
+
+h1{
+    font-family: Roboto;
+}
+p{
+    font-family: Roboto;
+}
+
+.backgroundElement{
+    background-color: aqua;
+    position: absolute;
+    width: 99vw;
+    height: 80%;
+    z-index: -1;
+    top:0px;
+    border-radius: 0px 0px 100% 0px
+}
 .aboutMe{
     display: grid;
     grid-template-columns: 1fr 3fr;
-    max-width: 60vw;
+    max-width: 80vw;
     justify-self: center;
     margin-top: 5%;
 }
 
 .aboutDiv{
-    max-width: fit-content;
+    max-width: 80%;
     align-self: center;
     padding: 5%;
     box-shadow: 2px 2px 10px;
+    background-color: white;
 }
 
+.aboutDiv > h1{
+    font-size: 3rem;
+    margin-bottom: 5%;
+}
+
+.aboutDiv > p{
+    font-size: 1rem;
+}
 .linkDiv{
+    margin-top: 5%;
     display: flex;
     justify-content: end;
     gap:10px;
 }
-.linkDiv > a{
+
+.linkDiv a{
     width: 5%;
 }
 
@@ -31,15 +60,16 @@
     box-shadow: 0px 2px 10px;
 }
 .imageDiv > h1{
-    width: fit-content;
     position: absolute;
-    bottom: 5%;
+    bottom: 2%;
+    left: 2%;
     color: white;
-    font-size: 250%;
+    font-size: 3rem
 }
-.imageDiv > img{
-    width: 15vw;
-    object-fit: fill;
+.imageDiv  img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .myProjects{
@@ -52,6 +82,7 @@
 }
 .myProjects > h1 {
     grid-column: 1 / 4;
+    font-size: 3rem;
 }
 
 .title{
@@ -61,11 +92,12 @@
     margin-bottom: 5%;
 }
 .title>h1{
-    max-width: fit-content;
+    font-size: 2rem;
 }
 .description{
     width: 100%;
     margin-top: auto;
+    font-size: 1rem;
 }
 .card{
     width: 80%;
@@ -86,36 +118,57 @@
 
 }
 
-.linkDivCard >a{
+.linkDivCard a{
     min-width: 25px;
     max-width: 10%;
 }
 
 .contactMe{
-    margin-top: 50px;
     display: flex;
-    gap: 10%;
-    padding: 2%;
-    background-color: lightblue;
+    margin-top: 50px;
     justify-content: center;
+    background-color: aqua;
+    width: 100vw;
+}
+
+.contactDetails > h1{
+    font-size: 3rem;
 }
 
 .contactDetails{
     display: flex;
     flex-direction: column;
     gap: 5%;
-    
+    margin: 3%;
+    font-size: 1rem;
+}
+.number{
+    display: flex;
+    align-items: center;
+    gap:1%
 }
 .number img{
-    max-width: 5%;
+    width: 5%;
 }
 
+.email{
+    display: flex;
+    align-items: center;
+    gap: 1%;
+}
 .email img{
-    max-width: 5%;
+    width: 5%;
 }
 .contactMe > img{
-    max-width: 40%;
+    width: 40%;
+    margin: 3%;
 }
-.linkDivContact >a img{
-    max-width: 10%;
+.linkDivContact{
+    display: flex;
+    gap: 10px;
+    justify-content: start
+}
+.linkDivContact a{
+    width: 30px;
+    height: 30px;
 }
